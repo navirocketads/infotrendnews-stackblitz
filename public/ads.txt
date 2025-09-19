@@ -1,0 +1,10 @@
+# ads.txt file for fitpro.com
+# This file is used to authorize digital advertising sellers
+
+# Google AdSense
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# Facebook/Meta
+facebook.com, 000000000000000, DIRECT, c3e20eee3f780d68
+
+# Add your actual publisher IDs when you get approved

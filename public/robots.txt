@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://vibecaster.online/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /*.xml$
+
+# Allow important pages
+Allow: /
+Allow: /quiz
+Allow: /vsl
+Allow: /privacy
+Allow: /terms
+Allow: /refund
+Allow: /cookies
+
+# Crawl delay
+Crawl-delay: 1
